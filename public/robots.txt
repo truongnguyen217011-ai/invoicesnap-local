@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://truongnguyen217011-ai.github.io/invoicesnap-local/sitemap.xml
